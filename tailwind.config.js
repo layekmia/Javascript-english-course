@@ -4,7 +4,8 @@ export default {
   theme: {
     extend: {
       fontFamily:{
-        poppins: ["Poppins", 'serif']
+        poppins: ["Poppins", 'serif'],
+        kalpurush: ['Kalpurush', 'sans-serif'],
       },
       colors:{
         primaryClr: "#422AD5"

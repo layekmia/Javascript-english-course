@@ -5,6 +5,7 @@
     <meta http-equiv="x-ua-compatible" content="ie=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="./src/tailwind.css" />
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
     <link
       rel="shortcut icon"
       href="./src/assets/logo.png"
@@ -21,13 +22,13 @@
     <title>English জানালা</title>
   </head>
   <body class="font-poppins">
-    <header class="px-20 bg-gray-100 border-b border-{rgba(189,189,189)}  w-full z-50">
+    <header id="header" class="px-20 bg-gray-100 border-b border-{rgba(189,189,189)}  z-50">
       <nav class="h-20 mx-auto flex items-center justify-between">
         <!-- nav logo -->
-        <div class="flex items-center">
+        <div class="flex items-center logo cursor-pointer">
           <span class="text-lg font-bold">English</span>
           <img src="./src/assets/logo.png" alt="" />
-          <span class="text-lg font-semibold">জানালা</span>
+          <span class="text-lg font-semibold font-kalpurush">জানালা</span>
         </div>
         <!-- nav buttons -->
         <ul id="nav__links" class="flex items-center gap-3">
@@ -45,7 +46,7 @@
             </div>
             <span>Learn</span>
           </a>
-          <button class="cursor-pointer navBtn">
+          <button id="logout" class="cursor-pointer navBtn">
             <i class="fa-solid fa-right-from-bracket"></i>
             <span>logout</span>
           </button>
@@ -55,14 +56,14 @@
     <!-- Hero section -->
     <section
       id="Hero-seciton"
-      class="h-[100vh] max-w-6xl mx-auto grid grid-cols-[3fr_2fr] items-center justify-items-center overflow-hidden"
+      class="h-[100vh] max-w-6xl mx-auto grid grid-cols-[3fr_2fr] items-center justify-items-center overflow-hidden gap-32"
     >
       <!-- hero content -->
       <div class="flex flex-col gap-5">
         <h1 class="text-3xl font-semibold">
           <span class="text-[#00BCFF]">English </span>is Easy!!
         </h1>
-        <p class="text-xl font-medium leading-[35px]">
+        <p class="text-[22px] font-medium leading-[35px] font-kalpurush">
           আজ থেকেই আপনার ভাষা শেখার যাত্রা শুরু করুন। আপনি যদি নতুন হন অথবা
           আপনার দক্ষতা বাড়াতে চান, আমাদের Interactive Lessons আপনাকে নিয়ে যাবে
           অন্য একটি Level এ
@@ -70,20 +71,22 @@
 
         <form action="#">
           <input
+            id="inputUsername"
             type="text"
             placeholder="Enter Your Name"
-            class="mb-4 py-2 px-4 rounded-lg border border-[rgba(24,_24,_27,_0.2)] outline-none"
+            class="mb-4 py-2 px-4 rounded-md border border-[rgba(24,_24,_27,_0.2)] outline-none"
           />
           <br />
           <input
+            id="inputPin"
             type="password"
             name=""
             id=""
-            placeholder="......."
-            class="mb-4 py-2 px-4 rounded-lg border border-[rgba(24,_24,_27,_0.2)] outline-none"
+            placeholder="Enter Login code (123456)"
+            class="mb-4 py-2 px-4 rounded-md border border-[rgba(24,_24,_27,_0.2)] outline-none"
           />
           <br />
-          <button
+          <button id="loginBtn"
             class="py-2 px-4 rounded-md bg-primaryClr text-white text-sm font-semibold"
           >
             Get Stated
@@ -98,62 +101,23 @@
 
     <!-- Main content section -->
     <main>
-      <section id="section--1" class="section max-w-6xl mx-auto">
+      <section id="section--1" class="section max-w-6xl mx-auto mt-12">
         <h2 class=" text-center font-bold text-3xl mb-8">
           <span class="text-[#00BCFF]">Let's</span> Learn Vocabularies
         </h2>
         
         <!-- Lessons button -->
         <div id="lessonBtnContainer" class="flex gap-5 justify-center">
-          <!-- <button class=" group text-xs font-semibold rounded-lg border border-primaryClr px-5 py-2.5 flex gap-1 text-primaryClr items-center">
-              <i class="fa-solid fa-book-open"></i>
-            <span>Lesson -1</span>
-          </button>
-          
-          <button class=" group text-xs font-semibold rounded-lg border border-primaryClr px-5 py-2.5 flex gap-1 text-primaryClr items-center">
-              <i class="fa-solid fa-book-open"></i>
-            <span>Lesson -2</span>
-          </button>
-          <button class=" group text-xs font-semibold rounded-lg border border-primaryClr px-5 py-2.5 flex gap-1 text-primaryClr items-center">
-              <i class="fa-solid fa-book-open"></i>
-            <span>Lesson -3</span>
-          </button>
-          <button class=" group text-xs font-semibold rounded-lg border border-primaryClr px-5 py-2.5 flex gap-1 text-primaryClr items-center">
-              <i class="fa-solid fa-book-open"></i>
-            <span>Lesson -4</span>
-          </button>
-          <button class=" group text-xs font-semibold rounded-lg border border-primaryClr px-5 py-2.5 flex gap-1 text-primaryClr items-center">
-              <i class="fa-solid fa-book-open"></i>
-            <span>Lesson -5</span>
-          </button>
-          <button class=" group text-xs font-semibold rounded-lg border border-primaryClr px-5 py-2.5 flex gap-1 text-primaryClr items-center">
-              <i class="fa-solid fa-book-open"></i>
-            <span>Lesson -6</span>
-          </button>
-          <button class=" group text-xs font-semibold rounded-lg border border-primaryClr px-5 py-2.5 flex gap-1 text-primaryClr items-center">
-              <i class="fa-solid fa-book-open"></i>
-            <span>Lesson -7</span>
-          </button> -->
         </div>
         <!-- Lesson content -->
+
         <div id="lessonCardContainer" class="mt-9 grid grid-cols-3 gap-6 p-6 bg-[#F8F8F8] rounded-2xl">
-          <!-- <div class="bg-white h-[300px] flex items-center flex-col justify-center gap-12 rounded-2xl">
-            <div class="text-center">
-              <h3 class="text-3xl font-bold">Eager</h3>
-              <p class="my-5 text-lg font-medium">Meaning /Pronounciation</p>
-              <span class="font-semibold text-3xl text-[#18181B] opacity-80">"আগ্রহী / ইগার"</span>
-            </div>
-            <div class="w-full px-10 flex justify-between">
-              <button class="w-12 h-12 bg-[#1A91FF1A] rounded-xl flex items-center justify-center"><i class="fa-solid fa-circle-info text-xl"></i></button>
-              <button class="w-12 h-12 bg-[#1A91FF1A] rounded-xl flex items-center justify-center"><i class="fa-solid fa-volume-high"></i></button>
-            </div>
-          </div> -->
+          
 
            <div class="col-span-full h-[150px]  flex items-center justify-center flex-col gap-2">
-              <h3 class="text-sm text-[#79716B]">আপনি এখনো কোন Lesson Select করেন ন</h3>
+              <h3 class="text-sm text-[#79716B] font-kalpurush">আপনি এখনো কোন Lesson Select করেন ন</h3>
               <h2 class="text-3xl font-medium">একটি Lesson Select করুন।</h2>
            </div>
-          
         </div>
       </section>
 
@@ -164,48 +128,47 @@
         <div class="space-y-3 my-12">
           <div class="collapse collapse-arrow bg-[#F8F8F8] border border-base-300">
             <input type="radio" name="my-accordion-2" checked="checked" />
-            <div class="collapse-title font-semibold">How do I create an account?</div>
-            <div class="collapse-content text-sm">Click the "Sign Up" button in the top right corner and follow the registration process.</div>
+            <div class="collapse-title font-semibold">1. the difference between var, let, and const ?</div>
+            <div class="collapse-content text-sm">In JavaScript, var, let, and const are keywords used for declaring variables, but they differ in scope and mutability: var is function-scoped, let and const are block-scoped, and const variables cannot be reassigned after initialization, while let and var can</div>
           </div>
           <div class="collapse collapse-arrow bg-[#F8F8F8] border border-base-300">
             <input type="radio" name="my-accordion-2" />
-            <div class="collapse-title font-semibold">I forgot my password. What should I do?</div>
-            <div class="collapse-content text-sm">Click on "Forgot Password" on the login page and follow the instructions sent to your email.</div>
+            <div class="collapse-title font-semibold">2. the difference between map(), forEach(), and filter()? </div>
+            <div class="collapse-content text-sm">well These are used to loop over on array. forEach: used to do any specific task no need return value. map: used to do some operation on each element and return a new array . and filter: used to get value that setisfied a specified condtion</div>
           </div>
           <div class="collapse collapse-arrow bg-[#F8F8F8] border border-base-300">
             <input type="radio" name="my-accordion-2" />
-            <div class="collapse-title font-semibold">How do I update my profile information?</div>
-            <div class="collapse-content text-sm">Go to "My Account" settings and select "Edit Profile" to make changes.</div>
+            <div class="collapse-title font-semibold">3.  explain arrow functions and how they are different from regular functions ?</div>
+            <div class="collapse-content text-sm"> explain arrow functions and how they are different from regular functions. The main diff between regular and arrow function that is this keword . Arro functions don't have their own this keyword , while regular functions has their own this keyword</div>
+          </div>
+          <div class="collapse collapse-arrow bg-[#F8F8F8] border border-base-300">
+            <input type="radio" name="my-accordion-2" />
+            <div class="collapse-title font-semibold">4. how JavaScript Promises work ?</div>
+            <div class="collapse-content text-sm">Promise is a object used as a placeholder of the future value of an asynchronous operation. It works in three states: <br> 1. Pending: The initial state, when the operation is still ongoing. <br> 2.
+              Resolved (Fulfilled): The operation completed successfully, and the promise is "resolved" with a resulting value. <br> 3.
+              Rejected: The operation failed, and the promise is "rejected" with a reason (error).
+            </div>
+          </div>
+
+          <div class="collapse collapse-arrow bg-[#F8F8F8] border border-base-300">
+            <input type="radio" name="my-accordion-2" />
+            <div class="collapse-title font-semibold">5. how closures work in JavaScript ?</div>
+            <div class="collapse-content text-sm">
+              Closures are created when a function is defined inside another function. The inner function maintains access to the variables of the outer function even after the outer function has returned.
+            </div>
           </div>
         </div>
       </section>
     </main>
 
     <!-- Custom modal -->
-    <div id="modal" class="fixed inset-0 bg-[rgba(0,0,0,.4)] backdrop-blur-sm flex items-center justify-center opacity-0 invisible transition-opacity duration-500">
-      <div class="p-5 bg-white w-[40%]  rounded-lg modal-content">
-        <div class="p-6 border-2 border-[rgb(237,_247,_255)] rounded-lg flex flex-col gap-6">
-          <h2 class="text-3xl font-semibold">Eager  (<i class="fa-solid fa-microphone"></i> :ইগার)</h2>
-          <div class="text-xl font-semibold">
-            <h4 class="mb-2.5">Meaning</h4>
-            <span>আগ্রহী</span>
-          </div>
-          <div class="text-xl font-semibold">
-            <h4 class="mb-2.5">Example</h4>
-            <span class="font-normal">The kids were eager to open their gifts.</span>
-          </div>
-          <div>
-            <h4 class="mb-2">সমার্থক শব্দ গুলো</h4>
-            <button class="py-[6px] px-5 bg-[#EDF7FF] border border-[rgb(215,228,239)] rounded-md text-lg">Enthusiastic</button>
-          </div>
-        </div>
-        <button id="modalClose" class="py-[6px] px-5 bg-primary rounded-lg text-lg font-medium text-white mt-6">Complete Learning</button>
-      </div>
+    <div id="modal" class="fixed inset-0 bg-[rgba(0,0,0,.4)] backdrop-blur-sm flex items-center justify-center opacity-0 invisible transition-opacity duration-500 z-[100]">
+      
     </div>
 
     <!-- Footer section -->
     <footer class=" border-t-2 border-[rgb(255,_235,_235)]">
-      <div class="py-20 flex items-center justify-between max-w-6xl mx-auto">
+      <div class="py-14 flex items-center justify-between max-w-6xl mx-auto">
         <div class="flex items-start flex-col gap-4">
           <h2 class="flex items-center text-xl font-semibold">
             <span class="">English</span>
@@ -213,7 +176,7 @@
             <span>জানালা</span>
           </h2>
           <div>
-            <p class="text-xl font-semibold">ইংরেজি শিখুন সহজে</p>
+            <p class="text-[22px] font-semibold font-kalpurush">ইংরেজি শিখুন সহজে</p>
             <p class="text-base">Providing ED-Tech Applications since 2025</p>
           </div>
       </div>
