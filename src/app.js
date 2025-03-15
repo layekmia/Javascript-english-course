@@ -25,7 +25,7 @@ const init = function () {
   header.classList.add("hidden");
 };
 
-// init();
+init();
 
 // * sticky navigation;
 window.addEventListener("scroll", function (e) {
