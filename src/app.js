@@ -1,4 +1,5 @@
 // Select All element;
+const navUl = document.getElementById('nav__links');
 const navLinks = document.querySelectorAll(".nav__link");
 const lessonCardContainer = document.getElementById("lessonCardContainer");
 const lessonBtnContainer = document.getElementById("lessonBtnContainer");
@@ -24,7 +25,7 @@ const init = function () {
   header.classList.add("hidden");
 };
 
-init();
+// init();
 
 // * sticky navigation;
 window.addEventListener("scroll", function (e) {
@@ -163,7 +164,7 @@ const renderModalContent = function (data) {
   modal.innerHTML = "";
   console.log(data.synonyms);
   const html = `
-    <div class="p-5 bg-white w-[40%]  rounded-lg modal-content">
+    <div class="p-5 bg-white w-[90%] lg:w-[40%]  rounded-lg modal-content">
         <div class="p-6 border-2 border-[rgb(237,_247,_255)] rounded-lg flex flex-col gap-6">
           <h2 class="text-3xl font-semibold">${
             data.word
@@ -184,7 +185,7 @@ const renderModalContent = function (data) {
           </div>
           <div>
             <h4 class="mb-2">সমার্থক শব্দ গুলো</h4>
-            <div class="flex items-center gap-3">
+            <div class="flex items-center gap-3 flex-wrap">
             ${
               data.synonyms.length !== 0
                 ? data.synonyms
@@ -274,4 +275,12 @@ const loginFunc = function (e) {
 logoutBtn.addEventListener("click", init);
 loginBtn.addEventListener("click", loginFunc);
 
+//* Responsive functionality;
 
+document.getElementById('mobileBtn').addEventListener('click', function(e){
+  navUl.classList.toggle('hidden')
+  setTimeout(()=>{
+    navUl.classList.toggle('translate-x-0')
+    navUl.classList.toggle('translate-x-[110%]');
+  }, 100)
+})

@@ -22,16 +22,18 @@
     <title>English জানালা</title>
   </head>
   <body class="font-poppins">
-    <header id="header" class="px-20 bg-gray-100 border-b border-{rgba(189,189,189)}  z-50">
-      <nav class="h-20 mx-auto flex items-center justify-between">
+    <header id="header" class="px-5 lg:px-20 bg-gray-100 border-b border-{rgba(189,189,189)}  z-50">
+      <nav class="h-16 lg:h-20  mx-auto flex items-center justify-between overflow-hidden ">
         <!-- nav logo -->
-        <div class="flex items-center logo cursor-pointer">
-          <span class="text-lg font-bold">English</span>
+        <div class="flex items-center logo cursor-pointer text-sm">
+          <span class="lg:text-lg font-bold">English</span>
           <img src="./src/assets/logo.png" alt="" />
-          <span class="text-lg font-semibold font-kalpurush">জানালা</span>
+          <span class="lg:text-lg font-semibold font-kalpurush">জানালা</span>
         </div>
         <!-- nav buttons -->
-        <ul id="nav__links" class="flex items-center gap-3">
+         <button id="mobileBtn" class="lg:hidden"><i class="fa-solid fa-bars text-lg"></i></button>
+
+        <ul id="nav__links" class="absolute top-16  rounded-lg p-5 lg:top-0 bg-[#ddd] hidden lg:flex flex-col lg:flex-row   lg:bg-transparent  lg:relative  items-center gap-3 right-0  transition-transform duration-500 translate-x-[110%] lg:translate-x-0">
           <a href="#section--1" class="nav__link navBtn">
             <div
               class="bg-primaryClr text-white rounded-2xl h-4 w-4 flex items-center justify-center"
@@ -56,10 +58,10 @@
     <!-- Hero section -->
     <section
       id="Hero-seciton"
-      class="h-[100vh] max-w-6xl mx-auto grid grid-cols-[3fr_2fr] items-center justify-items-center overflow-hidden gap-32"
+      class="mb-10 lg:mb-0 px-5  min-h-[100vh] max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-[3fr_2fr] items-center justify-items-center overflow-hidden gap-32"
     >
       <!-- hero content -->
-      <div class="flex flex-col gap-5">
+      <div class="flex flex-col gap-5 text-center lg:text-left">
         <h1 class="text-3xl font-semibold">
           <span class="text-[#00BCFF]">English </span>is Easy!!
         </h1>
@@ -70,11 +72,11 @@
         </p>
 
         <form action="#">
-          <input
+          <input 
             id="inputUsername"
             type="text"
             placeholder="Enter Your Name"
-            class="mb-4 py-2 px-4 rounded-md border border-[rgba(24,_24,_27,_0.2)] outline-none"
+            class="mb-4 py-2 px-4 rounded-md border border-[rgba(24,_24,_27,_0.2)] outline-none w-full lg:w-auto"
           />
           <br />
           <input
@@ -83,7 +85,7 @@
             name=""
             id=""
             placeholder="Enter Login code (123456)"
-            class="mb-4 py-2 px-4 rounded-md border border-[rgba(24,_24,_27,_0.2)] outline-none"
+            class="mb-4 py-2 px-4 rounded-md border border-[rgba(24,_24,_27,_0.2)] outline-none w-full lg:w-auto"
           />
           <br />
           <button id="loginBtn"
@@ -94,24 +96,24 @@
         </form>
       </div>
       <!-- hero image -->
-      <div>
+      <div class="row-start-1 lg:row-start-auto">
         <img src="./src/assets/hero-student.png" alt="" />
       </div>
     </section>
 
     <!-- Main content section -->
     <main>
-      <section id="section--1" class="section max-w-6xl mx-auto mt-12">
+      <section id="section--1" class="section max-w-6xl mx-auto mt-12 ">
         <h2 class=" text-center font-bold text-3xl mb-8">
           <span class="text-[#00BCFF]">Let's</span> Learn Vocabularies
         </h2>
         
         <!-- Lessons button -->
-        <div id="lessonBtnContainer" class="flex gap-5 justify-center">
+        <div id="lessonBtnContainer" class="flex flex-wrap gap-5 justify-center">
         </div>
         <!-- Lesson content -->
 
-        <div id="lessonCardContainer" class="mt-9 grid grid-cols-3 gap-6 p-6 bg-[#F8F8F8] rounded-2xl">
+        <div id="lessonCardContainer" class="mt-9 grid grid-cols-1 lg:grid-cols-3 gap-6 p-6 bg-[#F8F8F8] rounded-2xl">
           
 
            <div class="col-span-full h-[150px]  flex items-center justify-center flex-col gap-2">
@@ -122,7 +124,7 @@
       </section>
 
       <!-- Frequently Asked Questions -->
-      <section id="section--2" class="section max-w-6xl mx-auto my-[150px]">
+      <section id="section--2" class="px-5 lg:px-0 section max-w-6xl mx-auto my-[150px]">
         <h2 class="text-center text-3xl font-semibold "><span class="text-[#00BCFF]">Frequently</span> Asked Questions</h2>
 
         <div class="space-y-3 my-12">
@@ -167,26 +169,26 @@
     </div>
 
     <!-- Footer section -->
-    <footer class=" border-t-2 border-[rgb(255,_235,_235)]">
-      <div class="py-14 flex items-center justify-between max-w-6xl mx-auto">
-        <div class="flex items-start flex-col gap-4">
-          <h2 class="flex items-center text-xl font-semibold">
+    <footer class=" border-t-2 border-[rgb(255,_235,_235)] px-5 lg:px-0">
+      <div class="py-14  flex flex-col lg:flex-row  items-center justify-between max-w-6xl mx-auto">
+        <div class="flex items-center lg:items-start flex-col gap-4 ">
+          <h2 class="flex items-center text-xl font-semibold text-center">
             <span class="">English</span>
             <img src="./src/assets/logo.png" alt="">
             <span>জানালা</span>
           </h2>
-          <div>
+          <div class="text-center lg:text-left">
             <p class="text-[22px] font-semibold font-kalpurush">ইংরেজি শিখুন সহজে</p>
             <p class="text-base">Providing ED-Tech Applications since 2025</p>
           </div>
       </div>
-      <div class="self-end">
-          <h2 class="text-[#18181B] opacity-60">Follow us</h2>
-          <div>
-              <i class="fa-brands fa-facebook"></i>
-              <i class="fa-brands fa-youtube"></i>
-              <i class="fa-brands fa-instagram"></i>
-              <i class="fa-brands fa-github"></i>
+      <div class="lg:self-end mt-5 lg:mt-0">
+          <h2 class="text-[#18181B] opacity-60 text-center">Follow us</h2>
+          <div class="flex gap-2 mt-1">
+              <a href="#" target="_blank"><i class="fa-brands fa-facebook text-2xl"></i></a>
+              <a href="#" target="_blank"><i class="fa-brands fa-youtube text-2xl"></i></a>
+              <a href="#" target="_blank"><i class="fa-brands fa-instagram text-2xl"></i></a>
+              <a href="#" target="_blank"><i class="fa-brands fa-github text-2xl"></i></a>
           </div>
       </div>
       </div>
