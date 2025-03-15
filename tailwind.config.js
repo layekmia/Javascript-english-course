@@ -2,7 +2,14 @@
 export default {
   content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"], 
   theme: {
-    extend: {},
+    extend: {
+      fontFamily:{
+        poppins: ["Poppins", 'serif']
+      },
+      colors:{
+        primaryClr: "#422AD5"
+      }
+    },
   },
   plugins: [require("daisyui")],  // Make sure this is added
 };

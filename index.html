@@ -1,45 +1,233 @@
- <!DOCTYPE html>
- <html lang="en">
- <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="x-ua-compatible" content="ie=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./src/tailwind.css">
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="x-ua-compatible" content="ie=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./src/tailwind.css" />
+    <link
+      rel="shortcut icon"
+      href="./src/assets/logo.png"
+      type="image/x-icon"
+    />
+    <!-- Font Awesome cdn -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
     <title>English জানালা</title>
- </head> 
- <body class="bg-slate-800">
-    <h1 class="text-white">Hello world</h1>
-    <div class="avatar">
-        <div class="w-24 rounded">
-          <img src="https://img.daisyui.com/images/stock/photo-1534528741775-53994a69daeb.webp" />
+  </head>
+  <body class="font-poppins">
+    <header class="px-20 bg-gray-100 border-b border-{rgba(189,189,189)}  w-full z-50">
+      <nav class="h-20 mx-auto flex items-center justify-between">
+        <!-- nav logo -->
+        <div class="flex items-center">
+          <span class="text-lg font-bold">English</span>
+          <img src="./src/assets/logo.png" alt="" />
+          <span class="text-lg font-semibold">জানালা</span>
         </div>
+        <!-- nav buttons -->
+        <ul id="nav__links" class="flex items-center gap-3">
+          <a href="#section--1" class="nav__link navBtn">
+            <div
+              class="bg-primaryClr text-white rounded-2xl h-4 w-4 flex items-center justify-center"
+            >
+              <i class="fa-solid fa-question"></i>
+            </div>
+            <span>FAQ</span>
+          </a>
+          <a href="#section--2" class="nav__link navBtn group">
+            <div class="">
+              <i class="fa-solid fa-book-open group-hover:text-white"></i>
+            </div>
+            <span>Learn</span>
+          </a>
+          <button class="cursor-pointer navBtn">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            <span>logout</span>
+          </button>
+        </ul>
+      </nav>
+    </header>
+    <!-- Hero section -->
+    <section
+      id="Hero-seciton"
+      class="h-[100vh] max-w-6xl mx-auto grid grid-cols-[3fr_2fr] items-center justify-items-center overflow-hidden"
+    >
+      <!-- hero content -->
+      <div class="flex flex-col gap-5">
+        <h1 class="text-3xl font-semibold">
+          <span class="text-[#00BCFF]">English </span>is Easy!!
+        </h1>
+        <p class="text-xl font-medium leading-[35px]">
+          আজ থেকেই আপনার ভাষা শেখার যাত্রা শুরু করুন। আপনি যদি নতুন হন অথবা
+          আপনার দক্ষতা বাড়াতে চান, আমাদের Interactive Lessons আপনাকে নিয়ে যাবে
+          অন্য একটি Level এ
+        </p>
+
+        <form action="#">
+          <input
+            type="text"
+            placeholder="Enter Your Name"
+            class="mb-4 py-2 px-4 rounded-lg border border-[rgba(24,_24,_27,_0.2)] outline-none"
+          />
+          <br />
+          <input
+            type="password"
+            name=""
+            id=""
+            placeholder="......."
+            class="mb-4 py-2 px-4 rounded-lg border border-[rgba(24,_24,_27,_0.2)] outline-none"
+          />
+          <br />
+          <button
+            class="py-2 px-4 rounded-md bg-primaryClr text-white text-sm font-semibold"
+          >
+            Get Stated
+          </button>
+        </form>
       </div>
+      <!-- hero image -->
+      <div>
+        <img src="./src/assets/hero-student.png" alt="" />
+      </div>
+    </section>
 
+    <!-- Main content section -->
+    <main>
+      <section id="section--1" class="section max-w-6xl mx-auto">
+        <h2 class=" text-center font-bold text-3xl mb-8">
+          <span class="text-[#00BCFF]">Let's</span> Learn Vocabularies
+        </h2>
+        
+        <!-- Lessons button -->
+        <div id="lessonBtnContainer" class="flex gap-5 justify-center">
+          <!-- <button class=" group text-xs font-semibold rounded-lg border border-primaryClr px-5 py-2.5 flex gap-1 text-primaryClr items-center">
+              <i class="fa-solid fa-book-open"></i>
+            <span>Lesson -1</span>
+          </button>
+          
+          <button class=" group text-xs font-semibold rounded-lg border border-primaryClr px-5 py-2.5 flex gap-1 text-primaryClr items-center">
+              <i class="fa-solid fa-book-open"></i>
+            <span>Lesson -2</span>
+          </button>
+          <button class=" group text-xs font-semibold rounded-lg border border-primaryClr px-5 py-2.5 flex gap-1 text-primaryClr items-center">
+              <i class="fa-solid fa-book-open"></i>
+            <span>Lesson -3</span>
+          </button>
+          <button class=" group text-xs font-semibold rounded-lg border border-primaryClr px-5 py-2.5 flex gap-1 text-primaryClr items-center">
+              <i class="fa-solid fa-book-open"></i>
+            <span>Lesson -4</span>
+          </button>
+          <button class=" group text-xs font-semibold rounded-lg border border-primaryClr px-5 py-2.5 flex gap-1 text-primaryClr items-center">
+              <i class="fa-solid fa-book-open"></i>
+            <span>Lesson -5</span>
+          </button>
+          <button class=" group text-xs font-semibold rounded-lg border border-primaryClr px-5 py-2.5 flex gap-1 text-primaryClr items-center">
+              <i class="fa-solid fa-book-open"></i>
+            <span>Lesson -6</span>
+          </button>
+          <button class=" group text-xs font-semibold rounded-lg border border-primaryClr px-5 py-2.5 flex gap-1 text-primaryClr items-center">
+              <i class="fa-solid fa-book-open"></i>
+            <span>Lesson -7</span>
+          </button> -->
+        </div>
+        <!-- Lesson content -->
+        <div id="lessonCardContainer" class="mt-9 grid grid-cols-3 gap-6 p-6 bg-[#F8F8F8] rounded-2xl">
+          <!-- <div class="bg-white h-[300px] flex items-center flex-col justify-center gap-12 rounded-2xl">
+            <div class="text-center">
+              <h3 class="text-3xl font-bold">Eager</h3>
+              <p class="my-5 text-lg font-medium">Meaning /Pronounciation</p>
+              <span class="font-semibold text-3xl text-[#18181B] opacity-80">"আগ্রহী / ইগার"</span>
+            </div>
+            <div class="w-full px-10 flex justify-between">
+              <button class="w-12 h-12 bg-[#1A91FF1A] rounded-xl flex items-center justify-center"><i class="fa-solid fa-circle-info text-xl"></i></button>
+              <button class="w-12 h-12 bg-[#1A91FF1A] rounded-xl flex items-center justify-center"><i class="fa-solid fa-volume-high"></i></button>
+            </div>
+          </div> -->
 
+           <div class="col-span-full h-[150px]  flex items-center justify-center flex-col gap-2">
+              <h3 class="text-sm text-[#79716B]">আপনি এখনো কোন Lesson Select করেন ন</h3>
+              <h2 class="text-3xl font-medium">একটি Lesson Select করুন।</h2>
+           </div>
+          
+        </div>
+      </section>
 
+      <!-- Frequently Asked Questions -->
+      <section id="section--2" class="section max-w-6xl mx-auto my-[150px]">
+        <h2 class="text-center text-3xl font-semibold "><span class="text-[#00BCFF]">Frequently</span> Asked Questions</h2>
 
- 
-
-      <div class="card bg-base-100 w-96 shadow-sm">
-        <figure>
-          <img
-            src="https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp"
-            alt="Shoes" />
-        </figure>
-        <div class="card-body">
-          <h2 class="card-title">Card Title</h2>
-          <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
-          <div class="card-actions justify-end">
-            <button class="btn btn-primary">Buy Now</button>
+        <div class="space-y-3 my-12">
+          <div class="collapse collapse-arrow bg-[#F8F8F8] border border-base-300">
+            <input type="radio" name="my-accordion-2" checked="checked" />
+            <div class="collapse-title font-semibold">How do I create an account?</div>
+            <div class="collapse-content text-sm">Click the "Sign Up" button in the top right corner and follow the registration process.</div>
+          </div>
+          <div class="collapse collapse-arrow bg-[#F8F8F8] border border-base-300">
+            <input type="radio" name="my-accordion-2" />
+            <div class="collapse-title font-semibold">I forgot my password. What should I do?</div>
+            <div class="collapse-content text-sm">Click on "Forgot Password" on the login page and follow the instructions sent to your email.</div>
+          </div>
+          <div class="collapse collapse-arrow bg-[#F8F8F8] border border-base-300">
+            <input type="radio" name="my-accordion-2" />
+            <div class="collapse-title font-semibold">How do I update my profile information?</div>
+            <div class="collapse-content text-sm">Go to "My Account" settings and select "Edit Profile" to make changes.</div>
           </div>
         </div>
+      </section>
+    </main>
+
+    <!-- Custom modal -->
+    <div id="modal" class="fixed inset-0 bg-[rgba(0,0,0,.4)] backdrop-blur-sm flex items-center justify-center opacity-0 invisible transition-opacity duration-500">
+      <div class="p-5 bg-white w-[40%]  rounded-lg modal-content">
+        <div class="p-6 border-2 border-[rgb(237,_247,_255)] rounded-lg flex flex-col gap-6">
+          <h2 class="text-3xl font-semibold">Eager  (<i class="fa-solid fa-microphone"></i> :ইগার)</h2>
+          <div class="text-xl font-semibold">
+            <h4 class="mb-2.5">Meaning</h4>
+            <span>আগ্রহী</span>
+          </div>
+          <div class="text-xl font-semibold">
+            <h4 class="mb-2.5">Example</h4>
+            <span class="font-normal">The kids were eager to open their gifts.</span>
+          </div>
+          <div>
+            <h4 class="mb-2">সমার্থক শব্দ গুলো</h4>
+            <button class="py-[6px] px-5 bg-[#EDF7FF] border border-[rgb(215,228,239)] rounded-md text-lg">Enthusiastic</button>
+          </div>
+        </div>
+        <button id="modalClose" class="py-[6px] px-5 bg-primary rounded-lg text-lg font-medium text-white mt-6">Complete Learning</button>
       </div>
+    </div>
 
-
-
-
-
-
+    <!-- Footer section -->
+    <footer class=" border-t-2 border-[rgb(255,_235,_235)]">
+      <div class="py-20 flex items-center justify-between max-w-6xl mx-auto">
+        <div class="flex items-start flex-col gap-4">
+          <h2 class="flex items-center text-xl font-semibold">
+            <span class="">English</span>
+            <img src="./src/assets/logo.png" alt="">
+            <span>জানালা</span>
+          </h2>
+          <div>
+            <p class="text-xl font-semibold">ইংরেজি শিখুন সহজে</p>
+            <p class="text-base">Providing ED-Tech Applications since 2025</p>
+          </div>
+      </div>
+      <div class="self-end">
+          <h2 class="text-[#18181B] opacity-60">Follow us</h2>
+          <div>
+              <i class="fa-brands fa-facebook"></i>
+              <i class="fa-brands fa-youtube"></i>
+              <i class="fa-brands fa-instagram"></i>
+              <i class="fa-brands fa-github"></i>
+          </div>
+      </div>
+      </div>
+    </footer>
     <script src="./src/app.js"></script>
- </body>
- </html>
+  </body>
+</html>
